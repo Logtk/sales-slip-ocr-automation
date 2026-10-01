@@ -1,3 +1,11 @@
 .DS_Store
 Thumbs.db
 docs/linkedin_post_draft.md
+
+# prototype(Streamlit + Gemini)の実行時生成物・秘匿情報
+prototype/.env
+prototype/logs/
+prototype/cache/
+prototype/output/
+__pycache__/
+.pytest_cache/

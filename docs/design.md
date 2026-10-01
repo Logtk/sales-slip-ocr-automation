@@ -129,6 +129,7 @@ OCRによる読み取り自動化だけでは、荷主ごとに異なる料金�
 
 - 実OCRエンジンは統合しない。OCR統合の技術的検証よりも、抽出後の業務ロジック(訂正フェーズ・ルールエンジン)の設計力を見せることを優先する。
 - 単一 `index.html` + Tailwind CDN + Vanilla JS + SVG というスタックを踏襲し、ビルド不要・GitHub Pages直配信を維持する(既存案件 `Deliv_arrangement` 等との一貫性)。
+- 上記2点はデモ本体(`index.html`)の方針。2026-10-01、README Next Steps の「OCR抽出結果と二層レートの接続」を `prototype/`(Streamlit + Gemini、合成伝票のみ)で実装することを決定した(仕様書 `docs/specs/001_slip_ocr_tariff_prototype.md`)。デモ本体はこれまでどおり変更しない。
 - 表示用ラベル(日本語)とデータのキー(英語)を分離し、将来的な項目追加や英語圏向け展開があっても表示層だけの変更で対応できるようにする。
 
 ## 7. 未確定・要確認事項

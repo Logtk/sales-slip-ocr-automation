@@ -1,0 +1,5 @@
+option_code,display_name,unit_type,unit_price,aliases
+TIME_SPEC,時間指定,fixed,500,時間指定|午前指定|午後指定|AM指定|PM指定
+UPSTAIRS,荷揚げ(階段),fixed,2000,荷揚げ|階段上げ|階段
+UNPACK,開梱設置,per_piece,1500,開梱設置|開梱|設置
+WAIT,待機料,per_30min,1000,待機|待ち時間
