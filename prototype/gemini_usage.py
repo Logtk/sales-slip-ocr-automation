@@ -1,6 +1,6 @@
 """Gemini APIの使用量(トークン数)を1呼び出し1行のJSONLで記録する。
 
-C:/Dev/Claude/_ops/gemini_usage/daily_report.py が全案件分を集計し、案件別の推定コストを
+開発領域共通の _ops/gemini_usage/daily_report.py(このリポジトリ外) が全案件分を集計し、案件別の推定コストを
 Discordへ通知する(案件間の直接依存は作らず、ファイルを置くだけの疎結合)。
 記録の失敗で本処理を止めないよう、例外はすべて握りつぶす。
 """
